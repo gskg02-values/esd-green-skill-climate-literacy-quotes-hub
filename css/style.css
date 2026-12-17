@@ -1,0 +1,590 @@
+/* ============================================================================
+   THINK GREEN, THEN SKILL GREEN — MASTER STYLESHEET (css/style.css)
+   Quiet Museum Palette (Warm Parchment & Deep Forest) + Calm Dark Mode
+   Room-Distinct Low-Glare Card Tones & Luminous Top-Edge Hover Glows
+   ============================================================================ */
+
+:root {
+  --bg-parchment: #FAF6EB;
+  --bg-cream: #FFF9F0;
+  --bg-sand: #F2EBDC;
+  --border-museum: #E2DDD0;
+  --forest-deep: #163326;
+  --forest-mid: #1E3A2F;
+  --forest-night: #0F221A;
+  --forest-surface: #172E24;
+  --forest-border: #284A3B;
+  --emerald-leaf: #2D6A4F;
+  --sage-bright: #40916C;
+  --sage-mist: #EAF3EE;
+  --gold-warm: #C59B27;
+  --gold-soft: #F8F1DA;
+  --ink-charcoal: #1C2520;
+  --ink-slate: #4A5750;
+}
+
+/* Base Smoothness & Typography Polish */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+}
+
+/* ============================================================================
+   HEADER HEIGHT, CIRCULAR CORNER LOGO & STACKED TAGLINE
+   - Moves header bottom border cleanly down below logo + 2-line tagline
+   - Crops square black corners into a crisp gold-rimmed circular medallion
+   ============================================================================ */
+header > div > div:first-child {
+  height: auto !important;
+  min-height: 108px;         /* Mobile header height */
+  padding-top: 0.65rem;
+  padding-bottom: 0.75rem;
+}
+
+@media (min-width: 1024px) {
+  header > div > div:first-child {
+    min-height: 152px;       /* Desktop height — increase (e.g. 168px) to move border even lower */
+    padding-top: 0.85rem;
+    padding-bottom: 0.95rem;
+  }
+}
+
+/* Top-Left Corner Brand Stack (Logo + BEYOND SUSTAINABILITY / THE CONTINUITY) */
+.site-corner-logo-link {
+  margin-right: auto;        /* Pins logo stack to top-left while keeping nav at top-right */
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  text-decoration: none;
+  transition: transform 0.22s ease;
+}
+
+.site-corner-logo-link:hover {
+  transform: translateY(-1px);
+}
+
+/* Circular Medallion Frame — Eliminates any black square outer corners automatically */
+.site-corner-logo-frame {
+  width: 52px;               /* Mobile logo diameter */
+  height: 52px;
+  border-radius: 9999px;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  border: 1.5px solid rgba(197, 155, 39, 0.58);
+  box-shadow: 0 4px 14px -4px rgba(22, 51, 38, 0.24);
+  flex-shrink: 0;
+}
+
+html.dark .site-corner-logo-frame {
+  border-color: rgba(232, 194, 82, 0.65);
+  box-shadow: 0 4px 18px -4px rgba(0, 0, 0, 0.55);
+}
+
+.site-corner-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.06);    /* Slightly zooms inside circle to crop stubborn black corners */
+  display: block;
+}
+
+/* 2-Line Stacked Tagline Under Logo */
+.site-corner-tagline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-top: 6px;
+  line-height: 1.15;
+}
+
+.tagline-top {
+  font-family: 'Montserrat', system-ui, sans-serif;
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--forest-deep);
+  white-space: nowrap;
+}
+
+html.dark .tagline-top {
+  color: #FAF6EB;
+}
+
+.tagline-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  margin-top: 3px;
+}
+
+.tagline-word {
+  font-family: 'Montserrat', system-ui, sans-serif;
+  font-size: 6.5px;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: var(--gold-warm);
+  white-space: nowrap;
+}
+
+html.dark .tagline-word {
+  color: #E8C252;
+}
+
+/* Fading Hairlines on Either Side of "THE CONTINUITY" */
+.tagline-fade-left,
+.tagline-fade-right {
+  flex: 1;
+  min-width: 16px;
+  height: 1px;
+  display: block;
+}
+
+.tagline-fade-left {
+  background: linear-gradient(90deg, rgba(197, 155, 39, 0) 0%, rgba(197, 155, 39, 0.9) 100%);
+}
+
+.tagline-fade-right {
+  background: linear-gradient(90deg, rgba(197, 155, 39, 0.9) 0%, rgba(197, 155, 39, 0) 100%);
+}
+
+html.dark .tagline-fade-left {
+  background: linear-gradient(90deg, rgba(232, 194, 82, 0) 0%, rgba(232, 194, 82, 0.92) 100%);
+}
+
+html.dark .tagline-fade-right {
+  background: linear-gradient(90deg, rgba(232, 194, 82, 0.92) 0%, rgba(232, 194, 82, 0) 100%);
+}
+
+@media (min-width: 640px) {
+  .site-corner-logo-frame {
+    width: 64px;
+    height: 64px;
+  }
+  .tagline-top {
+    font-size: 9px;
+  }
+  .tagline-word {
+    font-size: 7.5px;
+  }
+  .tagline-fade-left,
+  .tagline-fade-right {
+    min-width: 22px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-corner-logo-frame {
+    width: 84px;             /* Desktop logo diameter */
+    height: 84px;
+  }
+  .tagline-top {
+    font-size: 10.5px;
+  }
+  .tagline-word {
+    font-size: 8.5px;
+  }
+  .tagline-fade-left,
+  .tagline-fade-right {
+    min-width: 28px;
+  }
+}
+
+/* Language View Mode Filtering (Bilingual / தமிழ் / EN) */
+body[data-lang="ta"] .lang-en {
+  display: none !important;
+}
+
+body[data-lang="en"] .lang-ta {
+  display: none !important;
+}
+
+/* Transliteration Toggle on Proverbs Page */
+body[data-translit="hide"] .translit-line {
+  display: none !important;
+}
+
+/* Hero Ambient Museum Radial Wash */
+.hero-ambient-wash {
+  background:
+    radial-gradient(ellipse at top right, rgba(64, 145, 108, 0.10), transparent 55%),
+    radial-gradient(ellipse at bottom left, rgba(197, 155, 39, 0.08), transparent 55%);
+}
+
+/* Botanical Orbit & Micro-Interaction Keyframes */
+@keyframes orbitSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes orbitReverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes gentlePulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-orbit-slow {
+  transform-origin: center;
+  animation: orbitSlow 52s linear infinite;
+}
+
+.animate-orbit-reverse {
+  transform-origin: center;
+  animation: orbitReverse 38s linear infinite;
+}
+
+.animate-pledge-pulse {
+  animation: gentlePulse 0.45s ease-out;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.55s ease-out both;
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate-orbit-slow,
+  .animate-orbit-reverse,
+  .animate-fade-up,
+  .animate-pledge-pulse {
+    animation: none !important;
+  }
+}
+
+/* Tabular Numbers for Live Counters & Card IDs */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean Hidden Scrollbar for Horizontal Chapter Pill Rail */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Chapter Rail Scroll Arrow Buttons */
+.chapter-arrow-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.chapter-arrow-btn:not(:disabled):active {
+  transform: scale(0.94);
+}
+
+/* ============================================================================
+   SHARED CARD LUMINOUS HOVER ARCHITECTURE
+   Creates the sleek illuminated top-edge gradient bar + soft border glow
+   ============================================================================ */
+article.thought-card,
+article.number-card,
+article.proverb-card,
+a.room-card {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s ease,
+    border-color 0.28s ease,
+    background-color 0.28s ease;
+}
+
+/* Top-edge luminous light bar (hidden at rest, illuminates smoothly on hover) */
+article.thought-card::before,
+article.number-card::before,
+article.proverb-card::before,
+a.room-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3.5px;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 2;
+  transition: opacity 0.28s ease;
+}
+
+article.thought-card:hover,
+article.thought-card:focus-within,
+article.number-card:hover,
+article.number-card:focus-within,
+article.proverb-card:hover,
+article.proverb-card:focus-within,
+a.room-card:hover,
+a.room-card:focus-visible {
+  transform: translateY(-3px);
+}
+
+article.thought-card:hover::before,
+article.thought-card:focus-within::before,
+article.number-card:hover::before,
+article.number-card:focus-within::before,
+article.proverb-card:hover::before,
+article.proverb-card:focus-within::before,
+a.room-card:hover::before,
+a.room-card:focus-visible::before {
+  opacity: 1;
+}
+
+/* ============================================================================
+   ROOM 1 — HOME: 280 THOUGHT CARDS (Emerald Botanical Glow)
+   ============================================================================ */
+article.thought-card::before,
+a.room-card::before {
+  background: linear-gradient(90deg, #2D6A4F 0%, #52B788 48%, rgba(82, 183, 136, 0.08) 100%);
+  box-shadow: 0 2px 12px rgba(45, 106, 79, 0.35);
+}
+
+article.thought-card:hover,
+article.thought-card:focus-within,
+a.room-card:hover,
+a.room-card:focus-visible {
+  border-color: rgba(45, 106, 79, 0.72);
+  box-shadow:
+    0 0 0 1px rgba(64, 145, 108, 0.28),
+    0 0 22px -4px rgba(64, 145, 108, 0.24),
+    0 16px 32px -14px rgba(22, 51, 38, 0.16);
+}
+
+html.dark article.thought-card::before,
+html.dark a.room-card::before {
+  background: linear-gradient(90deg, #52B788 0%, #74C69D 46%, rgba(116, 198, 157, 0.06) 100%);
+  box-shadow: 0 2px 16px rgba(82, 183, 136, 0.55);
+}
+
+html.dark article.thought-card:hover,
+html.dark article.thought-card:focus-within,
+html.dark a.room-card:hover,
+html.dark a.room-card:focus-visible {
+  border-color: rgba(116, 198, 157, 0.78);
+  box-shadow:
+    0 0 0 1px rgba(116, 198, 157, 0.35),
+    0 0 28px -5px rgba(82, 183, 136, 0.32),
+    0 18px 34px -14px rgba(0, 0, 0, 0.45);
+}
+
+/* ============================================================================
+   ROOM 2 — PLANET IN ONE NUMBER (Matte Obsidian Black + Warm Gold Accents Glow)
+   High-contrast dark gallery cards with radiant gold top-edge glow in both modes
+   ============================================================================ */
+.stat-figure {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+/* Matte Obsidian Black Card Surface (Consistent across Light & Dark page themes) */
+article.number-card,
+html.dark article.number-card {
+  background: linear-gradient(160deg, #161817 0%, #0B0D0C 100%);
+  border-color: rgba(212, 168, 56, 0.30);
+  color: #EDF2EE;
+  box-shadow: 0 12px 28px -12px rgba(0, 0, 0, 0.38);
+}
+
+/* Luminous Gold Top-Edge Light Bar on Hover */
+article.number-card::before,
+html.dark article.number-card::before {
+  background: linear-gradient(90deg, #F5D77A 0%, #D4A437 46%, rgba(212, 164, 55, 0.06) 100%);
+  box-shadow: 0 2px 18px rgba(232, 194, 82, 0.65);
+}
+
+/* Hover Border & Warm Gold Halo Glow */
+article.number-card:hover,
+article.number-card:focus-within,
+html.dark article.number-card:hover,
+html.dark article.number-card:focus-within {
+  border-color: rgba(232, 194, 82, 0.88);
+  box-shadow:
+    0 0 0 1px rgba(232, 194, 82, 0.42),
+    0 0 30px -4px rgba(212, 164, 55, 0.36),
+    0 18px 36px -14px rgba(0, 0, 0, 0.62);
+}
+
+/* Inner Typography & Controls inside Black-and-Gold Number Cards */
+article.number-card .stat-figure {
+  color: #E8C252;
+  text-shadow: 0 0 22px rgba(232, 194, 82, 0.22);
+}
+
+article.number-card .num-sdg-badge {
+  background-color: rgba(232, 194, 82, 0.12);
+  border: 1px solid rgba(232, 194, 82, 0.32);
+  color: #E8C252;
+}
+
+article.number-card .num-title-en {
+  color: #FAF6EB;
+}
+
+article.number-card .num-title-ta {
+  color: #DFC16D;
+}
+
+/* Subtle Gold Hairline Divider Below Number & Header for Breathing Space */
+article.number-card .number-header-divider {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(232, 194, 82, 0.55) 0%,
+    rgba(232, 194, 82, 0.18) 68%,
+    rgba(232, 194, 82, 0.02) 100%
+  );
+  margin: 0.25rem 0;
+}
+
+article.number-card .num-hook-en {
+  color: #EEF2EF;
+}
+
+article.number-card .num-hook-ta {
+  color: #D2DBD5;
+}
+
+article.number-card .num-detail-wrap {
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+article.number-card .num-detail-text {
+  color: #AAB5AE;
+}
+
+article.number-card .num-copy-btn {
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(232, 194, 82, 0.24);
+  color: #E5DFCE;
+}
+
+article.number-card .num-copy-btn:hover {
+  background-color: rgba(232, 194, 82, 0.16);
+  border-color: rgba(232, 194, 82, 0.65);
+  color: #FAF6EB;
+}
+
+/* ============================================================================
+   ROOM 3 — 100 CLIMATE PROVERBS (Warm Honey-Linen / Deep Olive-Amber Glow)
+   Cozy manuscript warmth that stands apart cleanly from both Room 1 & Room 2
+   ============================================================================ */
+
+/* Light Mode: Warm Antique Honey-Linen (low-glare, inviting for long Tamil reading) */
+article.proverb-card {
+  background: linear-gradient(160deg, #FCF5E4 0%, #F5EAD4 100%);
+  border-color: #E2D2B2;
+}
+
+article.proverb-card::before {
+  background: linear-gradient(90deg, #B8860B 0%, #D9A732 48%, rgba(217, 167, 50, 0.08) 100%);
+  box-shadow: 0 2px 14px rgba(197, 155, 39, 0.42);
+}
+
+article.proverb-card:hover,
+article.proverb-card:focus-within {
+  border-color: rgba(197, 155, 39, 0.88);
+  box-shadow:
+    0 0 0 1px rgba(197, 155, 39, 0.36),
+    0 0 26px -4px rgba(197, 155, 39, 0.30),
+    0 16px 32px -14px rgba(68, 49, 12, 0.16);
+}
+
+/* Dark Mode: Restful Deep Warm Olive-Umber + Soft Warm Gold Glow */
+html.dark article.proverb-card {
+  background: linear-gradient(160deg, #1E2C22 0%, #17231B 100%);
+  border-color: #3A4A38;
+}
+
+html.dark article.proverb-card::before {
+  background: linear-gradient(90deg, #E5BE53 0%, #C59B27 48%, rgba(229, 190, 83, 0.08) 100%);
+  box-shadow: 0 2px 18px rgba(229, 190, 83, 0.58);
+}
+
+html.dark article.proverb-card:hover,
+html.dark article.proverb-card:focus-within {
+  border-color: rgba(229, 190, 83, 0.85);
+  box-shadow:
+    0 0 0 1px rgba(229, 190, 83, 0.38),
+    0 0 30px -4px rgba(212, 168, 56, 0.30),
+    0 18px 36px -14px rgba(0, 0, 0, 0.52);
+}
+
+/* Public-Good Impact Counter Pulse */
+@keyframes impactBump {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.18); color: var(--gold-warm); }
+  100% { transform: scale(1); }
+}
+
+.impact-bump {
+  display: inline-block;
+  animation: impactBump 0.42s ease-out;
+}
+
+/* ============================================================================
+   PRINT-FRIENDLY STYLES (School Noticeboards & Classroom Handouts)
+   ============================================================================ */
+@media print {
+  header,
+  footer,
+  #assemblyModal,
+  #numberSpotlightModal,
+  #provSpotlightModal,
+  #toastBanner,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+  }
+
+  article.thought-card,
+  article.number-card,
+  article.proverb-card {
+    background: #FFFFFF !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    box-shadow: none !important;
+    border: 1px solid #CCCCCC !important;
+  }
+
+  article.thought-card::before,
+  article.number-card::before,
+  article.proverb-card::before {
+    display: none !important;
+  }
+}
