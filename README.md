@@ -19,7 +19,7 @@
 > *“There is no spare planet waiting in line—shift how we think while we still have time.”*  
 > **«மாற்றுப் பூமி நம்மிடம் இல்லை; இன்றே மாறினால் நாளைக்குக் கவலை இல்லை.»**
 
-[**Explore Live Archive**](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/) · [**Room 01: Planet in One Number (42)**](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/numbers.html) · [**Room 02: 100 Eco-Proverbs**](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/proverbs.html) · [**Room 03: 280 Thought Cards**](https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/index.html#archive)
+[**Explore Live Archive**](https://gskg02-values.github.io/esd-green-skill-climate-literacy-quotes-hub/) · [**Room 01: Planet in One Number (42)**](https://gskg02-values.github.io/esd-green-skill-climate-literacy-quotes-hub/numbers.html) · [**Room 02: 100 Eco-Proverbs**](https://gskg02-values.github.io/esd-green-skill-climate-literacy-quotes-hub/proverbs.html) · [**Room 03: 280 Thought Cards**](https://gskg02-values.github.io/esd-green-skill-climate-literacy-quotes-hub/index.html#archive)
 
 </div>
 
@@ -164,7 +164,7 @@ think-green-then-skill-green/
 ### Publish Free on GitHub Pages
 1. Upload the repository files to GitHub (preserve exact lowercase folder and filenames: `images/logo.png`, `css/style.css`, `js/*.js`).
 2. Go to **Settings → Pages → Build and deployment → Source: Deploy from a branch (`main` / `/root`)**.
-3. Once live, update `og:image` in `index.html`, `numbers.html`, and `proverbs.html` to your full live URL (`https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/images/logo.png`) so WhatsApp and social links display your logo thumbnail automatically.
+3. Once live, update `og:image` in `index.html`, `numbers.html`, and `proverbs.html` to your full live URL (`https://gskg02-values.github.io/esd-green-skill-climate-literacy-quotes-hub/images/logo.png`) so WhatsApp and social links display your logo thumbnail automatically.
 
 ---
 
