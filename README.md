@@ -177,6 +177,21 @@ think-green-then-skill-green/
 
 ---
 
+## About the Author
+
+**SIVA**  
+*An Emerging Thinker • Grassroots Naturalist • Village Farmer*
+
+### The Voice Behind the Archive
+
+Behind **Think Green, Then Skill Green** is an independent village farmer, grassroots naturalist, and patient observer of the living earth—working without institutional funding, formal academic titles, or any motive of profit or self-promotion.
+
+While the modern world often rushes past shifting monsoons, drying soil, and self-grown wild plants as ordinary background, he slows down to witness them. Season after season, guided by curiosity, sharp observation, and hands rooted in village soil, he translates living ecological wisdom into everyday Tamil and crisp English so young learners cultivate **green thinking** long before chasing green skills. To him, a humble village backyard is not empty land; it is a living library forged across billions of years of resilience.
+
+> 🌿 *“Speak once—yet so powerfully that the echoes of the word, carried by the righteousness of its meaning, compel the world to listen.”* 🌿
+
+---
+
 ## Open Use & Attribution
 
 This project is published as an **independent, free, ad-free Open Educational Resource (OER)** for non-commercial educational, classroom, community, and awareness use. Teachers, students, schools, NGOs, and eco-clubs are warmly encouraged to share, print, display, and translate these cards with simple credit to **Think Green, Then Skill Green**.
