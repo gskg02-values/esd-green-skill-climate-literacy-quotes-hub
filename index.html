@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Think Green, Then Skill Green | பசுமையாய் சிந்திப்போம், பிறகு செயல்படுவோம்</title>
+  <meta name="description" content="An Open Bilingual Archive of 280 Climate Literacy Thought Lines & Daily Green Actions — Aligned with UNESCO ESD for 2030 & UN SDGs 4, 11, 12, 13, 14, 15." />
+
+  <!-- Browser Tab Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="apple-touch-icon" href="images/logo.png" />
+
+  <!-- WhatsApp & Social Share Preview (Open Graph / Twitter) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Think Green, Then Skill Green" />
+  <meta property="og:title" content="Think Green, Then Skill Green | 280 Bilingual Climate Cards" />
+  <meta property="og:description" content="An open Tamil & English climate literacy archive: 42 Wake-Up Numbers, 100 Eco-Proverbs, and 280 Thought Cards with daily green actions — aligned with UNESCO ESD for 2030 & UN SDGs." />
+  <meta property="og:image" content="images/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Think Green, Then Skill Green | 280 Bilingual Climate Cards" />
+  <meta name="twitter:description" content="An open Tamil & English climate literacy archive: 42 Wake-Up Numbers, 100 Eco-Proverbs, and 280 Thought Cards with daily green actions — aligned with UNESCO ESD for 2030 & UN SDGs." />
+  <meta name="twitter:image" content="images/logo.png" />
+
+  <!-- Google Fonts: Playfair Display, Montserrat, and Noto Sans Tamil -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Configure Tailwind with custom "Quiet Museum meets Green Planet" design tokens
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            parchment: '#FAF6EB',
+            cream: '#FFF9F0',
+            sand: '#F2EBDC',
+            museumBorder: '#E2DDD0',
+            forestDeep: '#163326',
+            forestMid: '#1E3A2F',
+            forestNight: '#0F221A',
+            forestSurface: '#172E24',
+            forestBorder: '#284A3B',
+            emeraldLeaf: '#2D6A4F',
+            sageBright: '#40916C',
+            sageMist: '#EAF3EE',
+            goldWarm: '#C59B27',
+            goldSoft: '#F8F1DA',
+            charcoal: '#1C2520',
+            slateInk: '#4A5750'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Montserrat', 'system-ui', 'sans-serif'],
+            tamil: ['"Noto Sans Tamil"', 'sans-serif']
+          },
+          boxShadow: {
+            museum: '0 10px 30px -12px rgba(22, 51, 38, 0.08)',
+            museumHover: '0 18px 36px -14px rgba(22, 51, 38, 0.14)',
+            goldGlow: '0 8px 28px -10px rgba(197, 155, 39, 0.25)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom Museum & Climate Archive Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body data-lang="both" class="bg-parchment text-charcoal dark:bg-forestNight dark:text-[#EDF2EC] font-sans antialiased transition-colors duration-300 selection:bg-goldWarm/30">
+
+  <!-- =========================================================================
+       STICKY MINIMAL NAVIGATION BAR (Top-Right Aligned, Shared Across 3 Rooms)
+       ========================================================================= -->
+  <header class="sticky top-0 z-40 bg-parchment/90 dark:bg-forestNight/90 backdrop-blur-md border-b border-museumBorder dark:border-forestBorder transition-colors duration-300">
+    <div class="w-full px-4 sm:px-6 lg:px-7 xl:px-10">
+      <div class="flex items-center justify-between lg:justify-end h-16 sm:h-20 gap-3 lg:gap-4 xl:gap-6">
+
+        <!-- Top-Left Corner Logo + 2-Line Stacked Tagline (place logo at images/logo.png) -->
+        <a href="index.html" class="site-corner-logo-link" aria-label="Think Green, Then Skill Green — Beyond Sustainability, The Continuity">
+          <span class="site-corner-logo-frame">
+            <img src="images/logo.png" alt="Think Green, Then Skill Green Logo" width="512" height="512" class="site-corner-logo" />
+          </span>
+          <span class="site-corner-tagline">
+            <span class="tagline-top">BEYOND SUSTAINABILITY</span>
+            <span class="tagline-bottom">
+              <span class="tagline-fade-left" aria-hidden="true"></span>
+              <span class="tagline-word">THE CONTINUITY</span>
+              <span class="tagline-fade-right" aria-hidden="true"></span>
+            </span>
+          </span>
+        </a>
+
+        <!-- Brand Emblem & Title -->
+        <a href="index.html" class="hidden sm:flex items-center gap-2.5 group shrink-0">
+          <div class="w-9 h-9 rounded-xl bg-forestDeep dark:bg-emeraldLeaf flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+            <svg class="w-5 h-5 text-cream" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" opacity="0.45" />
+              <path d="M17 7C12.5 7 8.5 9.5 7 16C13.5 15.5 16.5 11.8 17 7Z" fill="currentColor" fill-opacity="0.2" />
+              <path d="M7 16L13 10.5" />
+            </svg>
+          </div>
+          <div class="truncate">
+            <span class="block font-serif font-semibold text-sm xl:text-[15px] text-forestDeep dark:text-cream tracking-tight whitespace-nowrap">
+              Think Green, Then Skill Green
+            </span>
+            <span class="hidden 2xl:block font-tamil text-[11px] text-emeraldLeaf dark:text-sageBright whitespace-nowrap">
+              பசுமையாய் சிந்திப்போம், பிறகு செயல்படுவோம்
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Jump Links -->
+        <nav class="hidden lg:flex items-center gap-3.5 xl:gap-5 text-[11px] xl:text-xs font-semibold uppercase tracking-wider text-slateInk dark:text-[#B8C9BF] shrink-0 whitespace-nowrap" aria-label="Primary Navigation">
+          <a href="#about" class="hover:text-forestDeep dark:hover:text-cream transition-colors whitespace-nowrap">About</a>
+          <a href="#unesco" class="hover:text-forestDeep dark:hover:text-cream transition-colors whitespace-nowrap">UNESCO 2030</a>
+          <a href="#sdgs" class="hover:text-forestDeep dark:hover:text-cream transition-colors whitespace-nowrap">UN SDGs</a>
+          <a href="numbers.html" class="hover:text-forestDeep dark:hover:text-cream transition-colors whitespace-nowrap">One Number (42)</a>
+          <a href="proverbs.html" class="hover:text-forestDeep dark:hover:text-cream transition-colors whitespace-nowrap">Proverbs (100)</a>
+          <a href="#archive" aria-current="page" class="px-3 py-1.5 rounded-full bg-forestDeep text-cream dark:bg-emeraldLeaf transition-colors whitespace-nowrap">Archive (280)</a>
+        </nav>
+
+        <!-- Controls: Language View Toggle + Theme Toggle + Mobile Menu Button -->
+        <div class="flex items-center gap-2 shrink-0">
+          <div class="inline-flex items-center p-1 rounded-full bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder text-[11px] font-semibold" role="group" aria-label="Language Display Mode">
+            <button type="button" data-lang-btn="both" onclick="setLanguageMode('both')" class="lang-btn px-2.5 py-1 rounded-full transition-colors bg-forestDeep text-cream dark:bg-emeraldLeaf">
+              Bilingual
+            </button>
+            <button type="button" data-lang-btn="ta" onclick="setLanguageMode('ta')" class="lang-btn font-tamil px-2.5 py-1 rounded-full transition-colors text-slateInk dark:text-[#B8C9BF] hover:text-forestDeep dark:hover:text-cream">
+              தமிழ்
+            </button>
+            <button type="button" data-lang-btn="en" onclick="setLanguageMode('en')" class="lang-btn px-2.5 py-1 rounded-full transition-colors text-slateInk dark:text-[#B8C9BF] hover:text-forestDeep dark:hover:text-cream">
+              EN
+            </button>
+          </div>
+
+          <button type="button" id="themeToggleBtn" onclick="toggleTheme()" aria-label="Toggle Parchment or Calm Dark Forest Mode" title="Switch Parchment / Calm Dark Forest Mode" class="p-2 rounded-full bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder text-forestDeep dark:text-goldWarm hover:border-goldWarm transition-colors">
+            <svg id="sunIcon" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg id="moonIcon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <button type="button" id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="Open Navigation Menu" class="lg:hidden p-2 rounded-full bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder text-forestDeep dark:text-cream">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Nav -->
+      <div id="mobileNav" class="hidden lg:hidden pb-4 pt-2 border-t border-museumBorder dark:border-forestBorder">
+        <div class="flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-wider">
+          <a href="#about" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-xl bg-cream dark:bg-forestSurface text-forestDeep dark:text-cream">About</a>
+          <a href="#unesco" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-xl bg-cream dark:bg-forestSurface text-forestDeep dark:text-cream">UNESCO 2030</a>
+          <a href="#sdgs" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-xl bg-cream dark:bg-forestSurface text-forestDeep dark:text-cream">UN SDGs</a>
+          <a href="numbers.html" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-xl bg-cream dark:bg-forestSurface text-forestDeep dark:text-cream">One Number (42)</a>
+          <a href="proverbs.html" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-xl bg-cream dark:bg-forestSurface text-forestDeep dark:text-cream">Proverbs (100)</a>
+          <a href="#archive" onclick="toggleMobileMenu(false)" class="px-3 py-2 rounded-xl bg-forestDeep text-cream dark:bg-emeraldLeaf">Archive (280)</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- =========================================================================
+         2. 3-LEVEL HERO HEADER (OPTION C) + GEOMETRIC BOTANICAL EARTH EMBLEM
+         ========================================================================= -->
+    <section class="relative overflow-hidden pt-10 pb-14 sm:pt-16 sm:pb-20">
+      <!-- Soft museum radial wash -->
+      <div class="pointer-events-none absolute inset-0 hero-ambient-wash"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column: 3-Level Typographic Hero -->
+          <div class="lg:col-span-8 space-y-6 animate-fade-up">
+            <!-- Eyebrow Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cream dark:bg-forestSurface border border-goldWarm/40 shadow-sm">
+              <span class="w-2 h-2 rounded-full bg-sageBright animate-pulse"></span>
+              <span class="text-[11px] sm:text-xs font-semibold tracking-widest uppercase text-emeraldLeaf dark:text-[#9FD6B9]">
+                Independent Climate Literacy Archive · UNESCO ESD for 2030
+              </span>
+            </div>
+
+            <!-- Level 1: Bilingual Title -->
+            <div class="space-y-2.5">
+              <h1 id="heroTitleEn" class="lang-en font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-forestDeep dark:text-cream leading-[1.12] tracking-tight">
+                Think Green, Then Skill Green
+              </h1>
+              <p id="heroTitleTa" class="lang-ta font-tamil text-2xl sm:text-3xl lg:text-[2.15rem] font-bold text-emeraldLeaf dark:text-[#8CD1AC] leading-snug">
+                பசுமையாய் சிந்திப்போம், பிறகு செயல்படுவோம்
+              </p>
+            </div>
+
+            <!-- Level 2: Bilingual Sub-Header -->
+            <div class="space-y-2 max-w-3xl">
+              <p id="heroSubEn" class="lang-en text-base sm:text-lg text-slateInk dark:text-[#C5D5CC] leading-relaxed font-medium">
+                An Open Bilingual Archive of 280 Climate Literacy Thought Lines &amp; Daily Green Actions — Aligned with UNESCO ESD for 2030 &amp; UN SDGs 4, 11, 12, 13, 14, 15
+              </p>
+              <p id="heroSubTa" class="lang-ta font-tamil text-sm sm:text-base text-slateInk/90 dark:text-[#AFC4B8] leading-relaxed">
+                யுனெஸ்கோ ESD 2030 மற்றும் ஐ.நா. நிலையான வளர்ச்சி இலக்குகளுடன் இணைந்த 280 இருமொழி காலநிலை சிந்தனை வரிகள் மற்றும் தினசரி செயல் குறிப்புகளின் திறந்த ஆவணக் காப்பகம்
+              </p>
+            </div>
+
+            <!-- Level 3: Gold-Bordered Punchy Climate Quote Callout -->
+            <div class="relative rounded-2xl bg-cream/95 dark:bg-forestSurface/90 border border-goldWarm/60 border-l-4 border-l-goldWarm p-5 sm:p-6 shadow-goldGlow backdrop-blur-sm">
+              <div class="flex items-start gap-3">
+                <span class="font-serif text-3xl leading-none text-goldWarm select-none" aria-hidden="true">“</span>
+                <div class="space-y-2">
+                  <p id="heroQuoteEn" class="lang-en font-serif italic text-lg sm:text-xl text-forestDeep dark:text-cream leading-snug">
+                    There is no spare planet waiting in line—shift how we think while we still have time.
+                  </p>
+                  <p id="heroQuoteTa" class="lang-ta font-tamil font-semibold text-base sm:text-lg text-emeraldLeaf dark:text-[#A8DFC1] leading-relaxed">
+                    மாற்றுப் பூமி நம்மிடம் இல்லை; இன்றே மாறினால் நாளைக்குக் கவலை இல்லை.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Primary CTA Buttons -->
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a href="#archive" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-forestDeep hover:bg-emeraldLeaf dark:bg-emeraldLeaf dark:hover:bg-sageBright text-cream font-semibold text-sm shadow-museum hover:shadow-museumHover transition-all">
+                <span>Explore Thought Cards</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+
+              <button type="button" onclick="openAssemblyModal()" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-cream dark:bg-forestSurface border border-goldWarm/70 hover:bg-goldSoft dark:hover:bg-forestMid text-forestDeep dark:text-cream font-semibold text-sm shadow-sm transition-all">
+                <svg class="w-4 h-4 text-goldWarm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                <span>Today's School Assembly Pick</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Minimal Geometric SVG Earth & Botanical Leaf Orbit Emblem (NO human figures) -->
+          <div class="lg:col-span-4 flex justify-center">
+            <div class="relative w-full max-w-[340px] aspect-square rounded-[2rem] bg-cream/80 dark:bg-forestSurface/75 border border-museumBorder dark:border-forestBorder p-6 shadow-museum flex flex-col items-center justify-center backdrop-blur-sm">
+              <svg viewBox="0 0 320 320" class="w-full h-full" role="img" aria-label="Geometric Earth sphere surrounded by botanical leaf orbits representing climate balance">
+                <defs>
+                  <radialGradient id="earthGlow" cx="45%" cy="40%" r="55%">
+                    <stop offset="0%" stop-color="#40916C" stop-opacity="0.28" />
+                    <stop offset="65%" stop-color="#2D6A4F" stop-opacity="0.14" />
+                    <stop offset="100%" stop-color="#163326" stop-opacity="0.02" />
+                  </radialGradient>
+                  <linearGradient id="goldRing" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#C59B27" stop-opacity="0.85" />
+                    <stop offset="100%" stop-color="#40916C" stop-opacity="0.55" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Soft background aura -->
+                <circle cx="160" cy="160" r="132" fill="url(#earthGlow)" />
+
+                <!-- Outer Orbit with Botanical Leaves -->
+                <g class="animate-orbit-slow">
+                  <circle cx="160" cy="160" r="126" fill="none" stroke="url(#goldRing)" stroke-width="1.2" stroke-dasharray="5 7" />
+                  <!-- Top Leaf Node -->
+                  <g transform="translate(160, 34)">
+                    <path d="M0,-12 C8,-8 10,2 0,10 C-10,2 -8,-8 0,-12 Z" fill="#2D6A4F" />
+                    <path d="M0,-10 L0,9" stroke="#FAF6EB" stroke-width="1.1" />
+                  </g>
+                  <!-- Bottom-Right Seed Node -->
+                  <circle cx="269" cy="223" r="5" fill="#C59B27" />
+                  <!-- Bottom-Left Leaf Node -->
+                  <g transform="translate(51, 223) rotate(-120)">
+                    <path d="M0,-10 C7,-6 8,2 0,8 C-8,2 -7,-6 0,-10 Z" fill="#40916C" />
+                  </g>
+                </g>
+
+                <!-- Inner Reverse Orbit -->
+                <g class="animate-orbit-reverse">
+                  <ellipse cx="160" cy="160" rx="98" ry="98" fill="none" stroke="#C59B27" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="2 6" />
+                  <circle cx="258" cy="160" r="4" fill="#40916C" />
+                  <circle cx="62" cy="160" r="3.5" fill="#C59B27" />
+                </g>
+
+                <!-- Central Geometric Earth Globe (Meridians + Latitudes) -->
+                <g stroke="#2D6A4F" stroke-width="1.4" fill="none" class="dark:stroke-[#74C69D]">
+                  <circle cx="160" cy="160" r="68" fill="#2D6A4F" fill-opacity="0.09" />
+                  <!-- Latitudes -->
+                  <ellipse cx="160" cy="160" rx="68" ry="22" opacity="0.6" />
+                  <ellipse cx="160" cy="160" rx="60" ry="45" opacity="0.35" />
+                  <!-- Longitudes -->
+                  <ellipse cx="160" cy="160" rx="28" ry="68" opacity="0.65" />
+                  <line x1="160" y1="92" x2="160" y2="228" opacity="0.55" />
+                  <line x1="92" y1="160" x2="228" y2="160" opacity="0.55" />
+                </g>
+
+                <!-- Central Twin Sprout Emblem inside Globe -->
+                <g transform="translate(160, 162)">
+                  <path d="M0,26 L0,-6" stroke="#163326" stroke-width="2.4" stroke-linecap="round" class="dark:stroke-[#FAF6EB]" />
+                  <!-- Left Botanical Leaf -->
+                  <path d="M0,6 C-22,4 -30,-12 -22,-24 C-8,-22 -1,-8 0,6 Z" fill="#2D6A4F" />
+                  <path d="M-2,4 L-16,-16" stroke="#FAF6EB" stroke-width="1.2" stroke-linecap="round" opacity="0.85" />
+                  <!-- Right Botanical Leaf -->
+                  <path d="M0,-2 C20,-4 28,-18 22,-30 C8,-28 1,-14 0,-2 Z" fill="#40916C" />
+                  <path d="M2,-4 L15,-22" stroke="#FAF6EB" stroke-width="1.2" stroke-linecap="round" opacity="0.85" />
+                  <!-- Gold Dawn Dewdrop -->
+                  <circle cx="0" cy="-35" r="4.2" fill="#C59B27" />
+                </g>
+              </svg>
+
+              <div class="mt-1 text-center">
+                <span class="inline-block text-[10px] font-semibold uppercase tracking-[0.2em] text-goldWarm">
+                  Know · Think · Act
+                </span>
+                <p class="font-tamil text-xs text-slateInk dark:text-[#A9BEB2] mt-0.5">
+                  அறிவு · சிந்தனை · தினசரி செயல்
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. LIVE GREEN PLANET & ARCHIVE TELEMETRY STRIP (4 LIVE COUNTER CARDS)
+         ========================================================================= -->
+    <section aria-label="Live Climate & Archive Telemetry" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+      <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-5">
+
+        <!-- Card 1: Countdown to UNESCO World Conference on ESD (Nairobi, Jan 13, 2027) -->
+        <div class="rounded-2xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder p-5 shadow-museum flex flex-col justify-between">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emeraldLeaf dark:text-[#8CD1AC]">
+              UNESCO Nairobi 2027
+            </span>
+            <span class="inline-flex items-center gap-1.5 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-sageMist dark:bg-forestMid text-emeraldLeaf dark:text-[#9FD6B9]">
+              <span class="w-1.5 h-1.5 rounded-full bg-sageBright animate-ping"></span>
+              LIVE
+            </span>
+          </div>
+          <div id="countdownNairobi" class="grid grid-cols-4 gap-1.5 text-center tabular-nums my-1">
+            <div class="rounded-xl bg-parchment dark:bg-forestNight/70 py-2 px-1 border border-museumBorder/70 dark:border-forestBorder">
+              <span id="nDays" class="block text-lg sm:text-xl font-bold text-forestDeep dark:text-cream">--</span>
+              <span class="text-[9px] uppercase tracking-wider text-slateInk dark:text-[#9EB3A7]">Days</span>
+            </div>
+            <div class="rounded-xl bg-parchment dark:bg-forestNight/70 py-2 px-1 border border-museumBorder/70 dark:border-forestBorder">
+              <span id="nHours" class="block text-lg sm:text-xl font-bold text-forestDeep dark:text-cream">--</span>
+              <span class="text-[9px] uppercase tracking-wider text-slateInk dark:text-[#9EB3A7]">Hrs</span>
+            </div>
+            <div class="rounded-xl bg-parchment dark:bg-forestNight/70 py-2 px-1 border border-museumBorder/70 dark:border-forestBorder">
+              <span id="nMins" class="block text-lg sm:text-xl font-bold text-forestDeep dark:text-cream">--</span>
+              <span class="text-[9px] uppercase tracking-wider text-slateInk dark:text-[#9EB3A7]">Min</span>
+            </div>
+            <div class="rounded-xl bg-parchment dark:bg-forestNight/70 py-2 px-1 border border-museumBorder/70 dark:border-forestBorder">
+              <span id="nSecs" class="block text-lg sm:text-xl font-bold text-goldWarm">--</span>
+              <span class="text-[9px] uppercase tracking-wider text-slateInk dark:text-[#9EB3A7]">Sec</span>
+            </div>
+          </div>
+          <p class="mt-3 text-[11px] text-slateInk dark:text-[#A9BEB2]">
+            World Conference on ESD · <strong>Jan 13, 2027</strong>
+          </p>
+        </div>
+
+        <!-- Card 2: Countdown to UN ESD for 2030 Horizon (Jan 1, 2030) -->
+        <div class="rounded-2xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder p-5 shadow-museum flex flex-col justify-between">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-goldWarm">
+              ESD for 2030 Horizon
+            </span>
+            <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-goldSoft dark:bg-goldWarm/15 text-goldWarm">
+              ROADMAP
+            </span>
+          </div>
+          <div id="countdown2030" class="grid grid-cols-3 gap-2 text-center tabular-nums my-1">
+            <div class="rounded-xl bg-parchment dark:bg-forestNight/70 py-2 px-1 border border-museumBorder/70 dark:border-forestBorder">
+              <span id="yDays" class="block text-lg sm:text-xl font-bold text-forestDeep dark:text-cream">----</span>
+              <span class="text-[9px] uppercase tracking-wider text-slateInk dark:text-[#9EB3A7]">Days</span>
+            </div>
+            <div class="rounded-xl bg-parchment dark:bg-forestNight/70 py-2 px-1 border border-museumBorder/70 dark:border-forestBorder">
+              <span id="yHours" class="block text-lg sm:text-xl font-bold text-forestDeep dark:text-cream">--</span>
+              <span class="text-[9px] uppercase tracking-wider text-slateInk dark:text-[#9EB3A7]">Hours</span>
+            </div>
+            <div class="rounded-xl bg-parchment dark:bg-forestNight/70 py-2 px-1 border border-museumBorder/70 dark:border-forestBorder">
+              <span id="yMins" class="block text-lg sm:text-xl font-bold text-emeraldLeaf dark:text-[#8CD1AC]">--</span>
+              <span class="text-[9px] uppercase tracking-wider text-slateInk dark:text-[#9EB3A7]">Mins</span>
+            </div>
+          </div>
+          <p class="mt-3 text-[11px] text-slateInk dark:text-[#A9BEB2]">
+            UN Sustainable Development Horizon · <strong>Jan 1, 2030</strong>
+          </p>
+        </div>
+
+        <!-- Card 3: Archive Build Progress (Dynamic from THOUGHT_CARDS array) -->
+        <div class="rounded-2xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder p-5 shadow-museum flex flex-col justify-between">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emeraldLeaf dark:text-[#8CD1AC]">
+              Archive Build Progress
+            </span>
+            <span id="progressPercentBadge" class="text-[11px] font-bold tabular-nums text-forestDeep dark:text-cream">
+              0%
+            </span>
+          </div>
+          <div>
+            <div class="flex items-baseline gap-1.5 tabular-nums">
+              <span id="liveCardsCount" class="text-3xl font-bold font-serif text-forestDeep dark:text-cream">--</span>
+              <span class="text-sm font-semibold text-slateInk dark:text-[#9EB3A7]">/ <span id="totalCardsTarget">280</span> Cards Live</span>
+            </div>
+            <!-- Animated Progress Bar -->
+            <div class="w-full h-2.5 rounded-full bg-sand dark:bg-forestNight mt-3 overflow-hidden border border-museumBorder/60 dark:border-forestBorder">
+              <div id="archiveProgressBar" class="h-full rounded-full bg-gradient-to-r from-emeraldLeaf via-sageBright to-goldWarm transition-all duration-1000 ease-out" style="width: 0%"></div>
+            </div>
+          </div>
+          <p id="liveChaptersStatus" class="mt-3 text-[11px] text-slateInk dark:text-[#A9BEB2]">
+            <strong id="mappedChaptersCount">14</strong> Chapters Mapped · Loading from <code>datas.js</code>
+          </p>
+        </div>
+
+        <!-- Card 4: Interactive "My Green Actions Pledged" Counter (localStorage persisted) -->
+        <div id="pledgeTelemetryCard" class="rounded-2xl bg-forestDeep dark:bg-emeraldLeaf/25 border border-forestDeep dark:border-sageBright/50 text-cream p-5 shadow-museum flex flex-col justify-between">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-goldWarm">
+              My Green Actions Pledged
+            </span>
+            <span class="text-[10px] font-tamil px-2 py-0.5 rounded-full bg-white/10 text-cream/90">
+              என் உறுதி
+            </span>
+          </div>
+          <div class="flex items-center justify-between gap-3 my-1">
+            <div class="flex items-baseline gap-2 tabular-nums">
+              <span id="pledgeCounterNumber" class="text-3xl sm:text-4xl font-bold font-serif text-cream">0</span>
+              <span class="text-xs text-cream/80">committed today</span>
+            </div>
+            <button type="button" onclick="scrollToArchive()" class="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-[11px] font-semibold transition-colors">
+              + Pledge
+            </button>
+          </div>
+          <p class="mt-2 text-[11px] text-cream/80 font-tamil">
+            Click “Commit Today / இன்று செய்வேன்” on any card below.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3B. THREE-ROOM MUSEUM GATEWAY (Wake the Mind · Root the Heart · Move Hands)
+         ========================================================================= -->
+    <section aria-label="Explore the Three Archive Rooms" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-14">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-5">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-goldWarm">Three Connected Rooms · மூன்று அறிவுக் கூடங்கள்</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forestDeep dark:text-cream mt-0.5">
+            Explore the Full Climate Literacy Commons
+          </h2>
+        </div>
+        <span class="text-xs text-slateInk dark:text-[#A9BEB2]">Separate lightweight pages for fast mobile reading</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Room 01: Planet in One Number (Wake the Mind) -->
+        <a href="numbers.html" class="room-card group rounded-3xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder hover:border-emeraldLeaf dark:hover:border-[#E8C252] p-6 shadow-museum hover:shadow-museumHover flex flex-col justify-between gap-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-xl bg-sageMist dark:bg-forestMid text-emeraldLeaf dark:text-[#E8C252] text-[11px] font-bold">Room 01 · Wake the Mind</span>
+              <span class="text-xs font-bold text-goldWarm tabular-nums">42 Live · 6 Themes</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-forestDeep dark:text-cream group-hover:text-emeraldLeaf dark:group-hover:text-[#E8C252] transition-colors">
+              Planet in One Number
+            </h3>
+            <p class="lang-ta font-tamil text-xs font-semibold text-emeraldLeaf dark:text-[#8CD1AC]">
+              ஒற்றை எண்ணில் பூமியின் உண்மைகள் (Bento Stats)
+            </p>
+            <p class="text-xs sm:text-sm text-slateInk dark:text-[#C5D5CC] leading-relaxed">
+              Less-talked, eye-opening statistics like 91% ocean heat uptake and ~50% phytoplankton oxygen that shift perception instantly.
+            </p>
+          </div>
+          <span class="text-xs font-bold text-emeraldLeaf dark:text-[#E8C252] flex items-center justify-between pt-3 border-t border-museumBorder/70 dark:border-forestBorder">
+            <span>Enter One Number Room</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </span>
+        </a>
+
+        <!-- Room 02: 100 Eco-Proverbs (Root the Heart) -->
+        <a href="proverbs.html" class="room-card group rounded-3xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder hover:border-goldWarm p-6 shadow-museum hover:shadow-museumHover flex flex-col justify-between gap-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-xl bg-goldSoft dark:bg-goldWarm/15 text-goldWarm text-[11px] font-bold">Room 02 · Root the Heart</span>
+              <span class="text-xs font-bold text-goldWarm tabular-nums">100 Live</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-forestDeep dark:text-cream group-hover:text-goldWarm transition-colors">
+              100 Eco-Proverbs
+            </h3>
+            <p class="lang-ta font-tamil text-xs font-semibold text-emeraldLeaf dark:text-[#8CD1AC]">
+              100 தமிழ் – ஆங்கில காலநிலை பழமொழிகள்
+            </p>
+            <p class="text-xs sm:text-sm text-slateInk dark:text-[#C5D5CC] leading-relaxed">
+              Crisp rhyming Tamil climate proverbs with pronunciation guides and English meanings—organized into 10 thematic shelves.
+            </p>
+          </div>
+          <span class="text-xs font-bold text-goldWarm flex items-center justify-between pt-3 border-t border-museumBorder/70 dark:border-forestBorder">
+            <span>Enter Proverbs Room</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </span>
+        </a>
+
+        <!-- Room 03: 280 Thought Cards & CTAs (Move the Hands) -->
+        <a href="#archive" class="room-card group rounded-3xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder hover:border-emeraldLeaf p-6 shadow-museum hover:shadow-museumHover flex flex-col justify-between gap-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-xl bg-forestDeep text-cream dark:bg-emeraldLeaf text-[11px] font-bold">Room 03 · Move the Hands</span>
+              <span class="text-xs font-bold text-emeraldLeaf dark:text-[#8CD1AC] tabular-nums">280 Live</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-forestDeep dark:text-cream group-hover:text-emeraldLeaf dark:group-hover:text-[#8CD1AC] transition-colors">
+              280 Thought Cards &amp; CTAs
+            </h3>
+            <p class="lang-ta font-tamil text-xs font-semibold text-emeraldLeaf dark:text-[#8CD1AC]">
+              14 அத்தியாயங்கள் · 280 சிந்தனை வரிகள் &amp; தினசரி செயல்கள்
+            </p>
+            <p class="text-xs sm:text-sm text-slateInk dark:text-[#C5D5CC] leading-relaxed">
+              Rhyming bilingual climate cards across 14 chapters, each paired with a 1-line local green action and Teacher Classroom Prompt.
+            </p>
+          </div>
+          <span class="text-xs font-bold text-emeraldLeaf dark:text-[#8CD1AC] flex items-center justify-between pt-3 border-t border-museumBorder/70 dark:border-forestBorder">
+            <span>Browse on This Page</span>
+            <span class="group-hover:translate-x-1 transition-transform">↓</span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. ABOUT, VISION & MISSION (MODERN BILINGUAL BENTO GRID)
+         ========================================================================= -->
+    <section id="about" class="scroll-mt-40 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t border-museumBorder/80 dark:border-forestBorder">
+      <div class="max-w-2xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-goldWarm">Foundation &amp; Purpose</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forestDeep dark:text-cream mt-1">
+          Why Green Thinking Must Come First
+        </h2>
+        <p class="lang-ta font-tamil text-base text-emeraldLeaf dark:text-[#8CD1AC] mt-1">
+          பசுமைத் திறன்களுக்கு முன் பசுமைச் சிந்தனை ஏன் அவசியம்?
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- About Bento Card (Spans 7 columns) -->
+        <article class="lg:col-span-7 rounded-3xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder p-6 sm:p-8 shadow-museum flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emeraldLeaf dark:text-[#8CD1AC]">
+              <span class="w-6 h-0.5 bg-goldWarm rounded-full"></span>
+              About This Initiative · இந்த முயற்சியைப் பற்றி
+            </div>
+
+            <div class="lang-en space-y-3.5 text-sm sm:text-[15px] text-slateInk dark:text-[#C5D5CC] leading-relaxed">
+              <p>
+                Teaching someone how to plant a sapling, install a solar panel, or sort plastic takes a single afternoon. Building the mindset that still cares for that sapling next month—and refuses careless waste every single day—takes <strong class="text-forestDeep dark:text-cream">green thinking</strong>.
+              </p>
+              <p class="pl-4 border-l-2 border-goldWarm italic font-serif text-base text-forestDeep dark:text-cream">
+                Without green thinking, green skills quickly turn into a one-day stage show.
+              </p>
+              <p>
+                Every Tamil line in this open archive is written in clear, everyday <strong class="text-forestDeep dark:text-cream">newspaper Tamil (செய்தித்தாள் தமிழ்)</strong> rather than heavy classical grammar, paired with crisp English and a 1-line daily action. Real local climate action cannot wait for adult workplace workshops—it begins in school, when young readers connect warming oceans, erratic monsoons, and shrinking resources to the street outside their door.
+              </p>
+            </div>
+
+            <div class="lang-ta pt-3 border-t border-museumBorder/70 dark:border-forestBorder/80 font-tamil text-sm sm:text-[15px] text-slateInk dark:text-[#B9CEC2] leading-relaxed space-y-3">
+              <p>
+                மரக்கன்று நடுவது, குப்பையைப் பிரிப்பது போன்ற பசுமைத் திறன்களை ஒரே நாளில் கற்றுக்கொடுக்க முடியும். ஆனால் அந்த மரத்தைத் தொடர்ந்து பாதுகாக்கும் மனநிலையை உருவாக்குவது <strong class="text-forestDeep dark:text-cream">பசுமைச் சிந்தனை</strong> மட்டுமே. பசுமைச் சிந்தனை இல்லாத திறன்கள் ஒரு நாள் கண்காட்சியாகவே முடிந்துவிடும்.
+              </p>
+              <p>
+                கடினமான இலக்கணத் தமிழில் அல்லாமல், பள்ளி மாணவர்கள் முதல் பொதுமக்கள் வரை உடனடியாகப் புரிந்துகொள்ளும் எளிய <strong class="text-forestDeep dark:text-cream">செய்தித்தாள் தமிழிலும்</strong> ஆங்கிலத்திலும் இந்த 280 சிந்தனை வரிகள் உருவாக்கப்படுகின்றன. உள்ளூர் காலநிலை பாதுகாப்பு வேலைக்குச் செல்பவர்களோடு மட்டும் நின்றுவிடாமல், பள்ளி வகுப்பறையிலிருந்தே தொடங்க வேண்டும்.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-sageMist dark:bg-forestMid text-emeraldLeaf dark:text-[#9FD6B9]">Newspaper Tamil + English</span>
+            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-goldSoft dark:bg-goldWarm/15 text-goldWarm">School-First Literacy</span>
+            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-sand dark:bg-forestNight text-forestDeep dark:text-cream">100% Free &amp; Ad-Free</span>
+          </div>
+        </article>
+
+        <!-- Vision & Mission Stack (Spans 5 columns) -->
+        <div id="vision-mission" class="lg:col-span-5 flex flex-col gap-6 scroll-mt-40">
+          <!-- Vision Card -->
+          <article class="rounded-3xl bg-forestDeep dark:bg-forestSurface border border-forestDeep dark:border-goldWarm/40 text-cream p-6 sm:p-7 shadow-museum space-y-3.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-widest text-goldWarm">Vision · தொலைநோக்கு</span>
+              <svg class="w-5 h-5 text-goldWarm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </div>
+            <p class="lang-en font-serif text-lg leading-relaxed text-cream">
+              A generation of climate-literate young citizens who begin with <strong>green thinking</strong> in school and carry lifelong <strong>green skills</strong> into their homes, communities, and careers—choosing ecological continuity over short-term convenience.
+            </p>
+            <p class="lang-ta font-tamil text-sm leading-relaxed text-cream/85 pt-2 border-t border-white/15">
+              பள்ளிப் பருவத்திலேயே பசுமைச் சிந்தனையை வளர்த்துக்கொண்டு, அதைத் தங்கள் வீடு, ஊர் மற்றும் எதிர்காலத் தொழில்களில் நிலையான பசுமைத் திறன்களாக மாற்றும் பொறுப்புள்ள இளம் தலைமுறையை உருவாக்குவது.
+            </p>
+          </article>
+
+          <!-- Mission Card -->
+          <article class="rounded-3xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder p-6 sm:p-7 shadow-museum space-y-3.5 flex-1">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-widest text-emeraldLeaf dark:text-[#8CD1AC]">Mission · நோக்கம்</span>
+              <svg class="w-5 h-5 text-emeraldLeaf dark:text-[#8CD1AC]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22c4-4 8-7.5 8-13a8 8 0 1 0-16 0c0 5.5 4 9 8 13Z"></path>
+                <path d="M12 13V7"></path>
+              </svg>
+            </div>
+            <ul class="lang-en space-y-2.5 text-sm text-slateInk dark:text-[#C5D5CC]">
+              <li class="flex gap-2.5"><span class="text-goldWarm font-bold">01.</span><span><strong>Accessible Bilingual Literacy:</strong> Translate urgent climate science into memorable rhyming Tamil &amp; English lines.</span></li>
+              <li class="flex gap-2.5"><span class="text-goldWarm font-bold">02.</span><span><strong>Perception Before Action:</strong> Replace one-day sustainability slogans with reflective daily mindset shifts.</span></li>
+              <li class="flex gap-2.5"><span class="text-goldWarm font-bold">03.</span><span><strong>Classroom to Community:</strong> Pair every line with a zero-cost 1-line CTA and a 5-minute Teacher Prompt.</span></li>
+              <li class="flex gap-2.5"><span class="text-goldWarm font-bold">04.</span><span><strong>Open &amp; Ad-Free Commons:</strong> Keep every card freely copyable for assemblies, noticeboards, and eco-clubs.</span></li>
+            </ul>
+            <p class="lang-ta font-tamil text-xs sm:text-sm text-slateInk dark:text-[#A9BEB2] leading-relaxed pt-2 border-t border-museumBorder/70 dark:border-forestBorder">
+              காலநிலை அறிவியலை எளிய செய்தித்தாள் தமிழிலும் ஆங்கிலத்திலும் கொண்டு சேர்த்து, ஒவ்வொரு வரியையும் ஒரு வரி செயல் குறிப்பு மற்றும் ஆசிரியர் கேள்வியுடன் இணைத்து, விளம்பரமின்றி இலவசமாகப் பொதுவெளியில் வழங்குதல்.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. UNESCO ESD FOR 2030 & NAIROBI 2027 ALIGNMENT SECTION
+         ========================================================================= -->
+    <section id="unesco" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t border-museumBorder/80 dark:border-forestBorder scroll-mt-40">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-goldWarm">Global Education Framework</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forestDeep dark:text-cream mt-1">
+            UNESCO ESD for 2030 &amp; Nairobi 2027 Alignment
+          </h2>
+          <p class="text-sm text-slateInk dark:text-[#B8C9BF] mt-2">
+            Mapped transparently across UNESCO’s 5 official Priority Action Areas and the road toward the <strong>UNESCO World Conference on ESD (Nairobi, Jan 13–15, 2027)</strong>.
+          </p>
+        </div>
+        <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-sageMist dark:bg-forestSurface border border-emeraldLeaf/20 dark:border-forestBorder text-xs font-semibold text-emeraldLeaf dark:text-[#9FD6B9] shrink-0">
+          <span>Strongest Impact:</span>
+          <span class="font-bold">PA 2 · PA 3 · PA 4 · PA 5</span>
+        </div>
+      </div>
+
+      <!-- 5-Row Structured Visual Matrix -->
+      <div class="rounded-3xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder overflow-hidden shadow-museum">
+        <!-- Table Header (Desktop) -->
+        <div class="hidden md:grid md:grid-cols-12 gap-4 px-6 py-3.5 bg-sand/70 dark:bg-forestMid/80 border-b border-museumBorder dark:border-forestBorder text-[11px] font-bold uppercase tracking-wider text-forestDeep dark:text-[#B8C9BF]">
+          <div class="col-span-4">UNESCO Priority Action Area</div>
+          <div class="col-span-6">How This Bilingual Archive Supports It</div>
+          <div class="col-span-2 text-right">Focus Level</div>
+        </div>
+
+        <div class="divide-y divide-museumBorder/80 dark:divide-forestBorder">
+          <!-- PA 1 -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-4 px-5 sm:px-6 py-4 sm:py-5 items-center hover:bg-parchment/70 dark:hover:bg-forestMid/40 transition-colors">
+            <div class="md:col-span-4 flex items-center gap-3">
+              <span class="w-8 h-8 rounded-xl bg-sand dark:bg-forestNight text-forestDeep dark:text-cream font-bold text-xs flex items-center justify-center shrink-0">PA 1</span>
+              <span class="font-semibold text-forestDeep dark:text-cream text-sm sm:text-base">Advancing Policy</span>
+            </div>
+            <div class="md:col-span-6 text-sm text-slateInk dark:text-[#C5D5CC]">
+              Encourages informed civic questioning so young citizens and parents engage thoughtfully on local heat, trees, water bodies, and urban planning.
+            </div>
+            <div class="md:col-span-2 flex md:justify-end">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-sand dark:bg-forestNight text-slateInk dark:text-[#B8C9BF] border border-museumBorder dark:border-forestBorder">Supporting</span>
+            </div>
+          </div>
+
+          <!-- PA 2 -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-4 px-5 sm:px-6 py-4 sm:py-5 items-center hover:bg-parchment/70 dark:hover:bg-forestMid/40 transition-colors">
+            <div class="md:col-span-4 flex items-center gap-3">
+              <span class="w-8 h-8 rounded-xl bg-forestDeep text-cream dark:bg-emeraldLeaf font-bold text-xs flex items-center justify-center shrink-0">PA 2</span>
+              <span class="font-semibold text-forestDeep dark:text-cream text-sm sm:text-base">Transforming Learning Environments</span>
+            </div>
+            <div class="md:col-span-6 text-sm text-slateInk dark:text-[#C5D5CC]">
+              Brings mother-tongue climate literacy directly onto school noticeboards, morning assemblies, eco-clubs, and calm low-bandwidth digital reading spaces.
+            </div>
+            <div class="md:col-span-2 flex md:justify-end">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-forestDeep text-cream dark:bg-emeraldLeaf">Primary</span>
+            </div>
+          </div>
+
+          <!-- PA 3 -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-4 px-5 sm:px-6 py-4 sm:py-5 items-center hover:bg-parchment/70 dark:hover:bg-forestMid/40 transition-colors">
+            <div class="md:col-span-4 flex items-center gap-3">
+              <span class="w-8 h-8 rounded-xl bg-emeraldLeaf/15 dark:bg-emeraldLeaf/30 text-emeraldLeaf dark:text-[#9FD6B9] font-bold text-xs flex items-center justify-center shrink-0">PA 3</span>
+              <span class="font-semibold text-forestDeep dark:text-cream text-sm sm:text-base">Building Capacities of Educators</span>
+            </div>
+            <div class="md:col-span-6 text-sm text-slateInk dark:text-[#C5D5CC]">
+              Equips teachers with ready-to-use, zero-prep 1-line classroom prompts beneath every card to spark confident 5-minute climate conversations.
+            </div>
+            <div class="md:col-span-2 flex md:justify-end">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-sageMist dark:bg-sageBright/20 text-emeraldLeaf dark:text-[#9FD6B9] border border-emeraldLeaf/25">Strong</span>
+            </div>
+          </div>
+
+          <!-- PA 4 -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-4 px-5 sm:px-6 py-4 sm:py-5 items-center hover:bg-parchment/70 dark:hover:bg-forestMid/40 transition-colors">
+            <div class="md:col-span-4 flex items-center gap-3">
+              <span class="w-8 h-8 rounded-xl bg-forestDeep text-cream dark:bg-emeraldLeaf font-bold text-xs flex items-center justify-center shrink-0">PA 4</span>
+              <span class="font-semibold text-forestDeep dark:text-cream text-sm sm:text-base">Empowering and Mobilizing Youth</span>
+            </div>
+            <div class="md:col-span-6 text-sm text-slateInk dark:text-[#C5D5CC]">
+              Cultivates critical green thinking early in life so young learners lead lasting everyday habits instead of one-day environmental show-offs.
+            </div>
+            <div class="md:col-span-2 flex md:justify-end">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-forestDeep text-cream dark:bg-emeraldLeaf">Primary</span>
+            </div>
+          </div>
+
+          <!-- PA 5 -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-4 px-5 sm:px-6 py-4 sm:py-5 items-center hover:bg-parchment/70 dark:hover:bg-forestMid/40 transition-colors">
+            <div class="md:col-span-4 flex items-center gap-3">
+              <span class="w-8 h-8 rounded-xl bg-forestDeep text-cream dark:bg-emeraldLeaf font-bold text-xs flex items-center justify-center shrink-0">PA 5</span>
+              <span class="font-semibold text-forestDeep dark:text-cream text-sm sm:text-base">Accelerating Local-Level Actions</span>
+            </div>
+            <div class="md:col-span-6 text-sm text-slateInk dark:text-[#C5D5CC]">
+              Connects global planetary science directly to daily street, kitchen, and neighborhood realities through practical 1-line green action CTAs.
+            </div>
+            <div class="md:col-span-2 flex md:justify-end">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-forestDeep text-cream dark:bg-emeraldLeaf">Primary</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gold-Accented Honest Scope Note -->
+      <div class="mt-6 rounded-2xl bg-goldSoft/80 dark:bg-goldWarm/10 border border-goldWarm/60 p-5 flex items-start gap-3.5">
+        <div class="w-8 h-8 rounded-xl bg-goldWarm/20 text-goldWarm flex items-center justify-center shrink-0 mt-0.5">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="16" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+          </svg>
+        </div>
+        <div class="text-xs sm:text-sm text-forestDeep dark:text-[#E8DFC5] leading-relaxed">
+          <strong class="uppercase tracking-wider text-goldWarm block mb-1">Honest Scope Statement</strong>
+          Words and thought lines alone cannot fulfil global education policies or replace institutional climate action. This archive is transparently offered as an <strong>independent, non-commercial educational communication resource</strong> supporting students, educators, and local communities along the UNESCO ESD for 2030 pathway.
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. UN SDGs CONTRIBUTION MATRIX (INTERACTIVE BENTO CARDS)
+         ========================================================================= -->
+    <section id="sdgs" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t border-museumBorder/80 dark:border-forestBorder scroll-mt-40">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-goldWarm">UN 2030 Agenda Mapping</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forestDeep dark:text-cream mt-1">
+            UN SDGs Contribution Matrix
+          </h2>
+          <p class="text-sm text-slateInk dark:text-[#B8C9BF] mt-2">
+            Click any Core SDG card below to jump straight to the archive filtered by that goal.
+          </p>
+        </div>
+        <span class="text-xs font-semibold text-emeraldLeaf dark:text-[#8CD1AC]">
+          6 Core Goals · 2 Supporting Bridges
+        </span>
+      </div>
+
+      <!-- 6 Core SDG Interactive Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- SDG 4 -->
+        <button type="button" onclick="filterBySdgFromMatrix('SDG 4')" class="text-left group rounded-3xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder hover:border-emeraldLeaf dark:hover:border-sageBright p-6 shadow-museum hover:shadow-museumHover transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-xl bg-forestDeep text-cream dark:bg-emeraldLeaf text-xs font-bold">SDG 4 · Target 4.7</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-goldSoft dark:bg-goldWarm/15 text-goldWarm">Primary (Direct)</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-forestDeep dark:text-cream group-hover:text-emeraldLeaf dark:group-hover:text-[#8CD1AC] transition-colors">Quality Education</h3>
+            <p class="mt-2 text-sm text-slateInk dark:text-[#C5D5CC] leading-relaxed">
+              True education goes beyond exams; it teaches how to live responsibly with nature—cultivating <strong>mindset before skillset</strong> from school classrooms upward.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-museumBorder/70 dark:border-forestBorder flex items-center justify-between text-xs font-semibold text-emeraldLeaf dark:text-[#8CD1AC]">
+            <span>Filter Archive by SDG 4</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </div>
+        </button>
+
+        <!-- SDG 12 -->
+        <button type="button" onclick="filterBySdgFromMatrix('SDG 12')" class="text-left group rounded-3xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder hover:border-emeraldLeaf dark:hover:border-sageBright p-6 shadow-museum hover:shadow-museumHover transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-xl bg-forestDeep text-cream dark:bg-emeraldLeaf text-xs font-bold">SDG 12 · Target 12.8</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-goldSoft dark:bg-goldWarm/15 text-goldWarm">Primary (Direct)</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-forestDeep dark:text-cream group-hover:text-emeraldLeaf dark:group-hover:text-[#8CD1AC] transition-colors">Responsible Consumption</h3>
+            <p class="mt-2 text-sm text-slateInk dark:text-[#C5D5CC] leading-relaxed">
+              Exposes the hidden ecological bill behind wasted food, disposable plastics, and idle electricity—paired with repeatable household and school habits.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-museumBorder/70 dark:border-forestBorder flex items-center justify-between text-xs font-semibold text-emeraldLeaf dark:text-[#8CD1AC]">
+            <span>Filter Archive by SDG 12</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </div>
+        </button>
+
+        <!-- SDG 13 -->
+        <button type="button" onclick="filterBySdgFromMatrix('SDG 13')" class="text-left group rounded-3xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder hover:border-emeraldLeaf dark:hover:border-sageBright p-6 shadow-museum hover:shadow-museumHover transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-xl bg-forestDeep text-cream dark:bg-emeraldLeaf text-xs font-bold">SDG 13 · Target 13.3</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-goldSoft dark:bg-goldWarm/15 text-goldWarm">Primary (Direct)</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-forestDeep dark:text-cream group-hover:text-emeraldLeaf dark:group-hover:text-[#8CD1AC] transition-colors">Climate Action</h3>
+            <p class="mt-2 text-sm text-slateInk dark:text-[#C5D5CC] leading-relaxed">
+              Builds early climate literacy, heatwave awareness, and everyday preparedness so erratic monsoons and warming trends trigger calm local action.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-museumBorder/70 dark:border-forestBorder flex items-center justify-between text-xs font-semibold text-emeraldLeaf dark:text-[#8CD1AC]">
+            <span>Filter Archive by SDG 13</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </div>
+        </button>
+
+        <!-- SDG 11 -->
+        <button type="button" onclick="filterBySdgFromMatrix('SDG 11')" class="text-left group rounded-3xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder hover:border-emeraldLeaf dark:hover:border-sageBright p-6 shadow-museum hover:shadow-museumHover transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-xl bg-emeraldLeaf/15 text-emeraldLeaf dark:bg-emeraldLeaf/30 dark:text-[#9FD6B9] text-xs font-bold">SDG 11 · Target 11.b</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-sageMist dark:bg-forestMid text-emeraldLeaf dark:text-[#9FD6B9]">Strong (Community)</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-forestDeep dark:text-cream group-hover:text-emeraldLeaf dark:group-hover:text-[#8CD1AC] transition-colors">Sustainable Cities &amp; Communities</h3>
+            <p class="mt-2 text-sm text-slateInk dark:text-[#C5D5CC] leading-relaxed">
+              Builds civic readiness to safeguard neighborhood tree shade, local water tanks, open soil patches, and clear stormwater paths before flash floods hit.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-museumBorder/70 dark:border-forestBorder flex items-center justify-between text-xs font-semibold text-emeraldLeaf dark:text-[#8CD1AC]">
+            <span>Filter Archive by SDG 11</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </div>
+        </button>
+
+        <!-- SDG 14 -->
+        <button type="button" onclick="filterBySdgFromMatrix('SDG 14')" class="text-left group rounded-3xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder hover:border-emeraldLeaf dark:hover:border-sageBright p-6 shadow-museum hover:shadow-museumHover transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-xl bg-emeraldLeaf/15 text-emeraldLeaf dark:bg-emeraldLeaf/30 dark:text-[#9FD6B9] text-xs font-bold">SDG 14 · 14.1, 14.3</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-sageMist dark:bg-forestMid text-emeraldLeaf dark:text-[#9FD6B9]">Strong (Ocean)</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-forestDeep dark:text-cream group-hover:text-emeraldLeaf dark:group-hover:text-[#8CD1AC] transition-colors">Life Below Water</h3>
+            <p class="mt-2 text-sm text-slateInk dark:text-[#C5D5CC] leading-relaxed">
+              Connects inland drain discipline and carbon emissions directly to ocean warming, marine heatwaves, coral reefs, mangroves, and coastal security.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-museumBorder/70 dark:border-forestBorder flex items-center justify-between text-xs font-semibold text-emeraldLeaf dark:text-[#8CD1AC]">
+            <span>Filter Archive by SDG 14</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </div>
+        </button>
+
+        <!-- SDG 15 -->
+        <button type="button" onclick="filterBySdgFromMatrix('SDG 15')" class="text-left group rounded-3xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder hover:border-emeraldLeaf dark:hover:border-sageBright p-6 shadow-museum hover:shadow-museumHover transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-xl bg-emeraldLeaf/15 text-emeraldLeaf dark:bg-emeraldLeaf/30 dark:text-[#9FD6B9] text-xs font-bold">SDG 15 · Target 15.5</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-sageMist dark:bg-forestMid text-emeraldLeaf dark:text-[#9FD6B9]">Strong (Ecological)</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-forestDeep dark:text-cream group-hover:text-emeraldLeaf dark:group-hover:text-[#8CD1AC] transition-colors">Life on Land</h3>
+            <p class="mt-2 text-sm text-slateInk dark:text-[#C5D5CC] leading-relaxed">
+              Cultivates everyday empathy for disappearing birds, pollinators, native trees, and living soil right around our schools, gardens, and farms.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-museumBorder/70 dark:border-forestBorder flex items-center justify-between text-xs font-semibold text-emeraldLeaf dark:text-[#8CD1AC]">
+            <span>Filter Archive by SDG 15</span>
+            <span class="group-hover:translate-x-1 transition-transform">→</span>
+          </div>
+        </button>
+      </div>
+
+      <!-- Compact Supporting Goals Strip + UNGA Res 72/222 -->
+      <div class="mt-5 rounded-2xl bg-sand/75 dark:bg-forestSurface/80 border border-museumBorder dark:border-forestBorder px-5 py-4 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2.5 text-xs sm:text-sm">
+          <span class="px-2.5 py-1 rounded-full bg-cream dark:bg-forestNight border border-museumBorder dark:border-forestBorder font-bold text-forestDeep dark:text-cream">
+            Supporting — Awareness Bridge
+          </span>
+          <span class="text-slateInk dark:text-[#C5D5CC]">
+            <button type="button" onclick="filterBySdgFromMatrix('SDG 3*')" class="font-bold underline decoration-goldWarm/60 underline-offset-2 text-forestDeep dark:text-cream hover:text-emeraldLeaf">SDG 3* Good Health</button> &amp; <button type="button" onclick="filterBySdgFromMatrix('SDG 6*')" class="font-bold underline decoration-goldWarm/60 underline-offset-2 text-forestDeep dark:text-cream hover:text-emeraldLeaf">SDG 6* Clean Water</button> — linking heat stress, polluted air, and shrinking groundwater directly to family health and daily taps.
+          </span>
+        </div>
+        <span class="text-[11px] font-semibold text-emeraldLeaf dark:text-[#8CD1AC] shrink-0">
+          UNGA Resolution 72/222 · ESD as Key Enabler
+        </span>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. "BEFORE YOU READ" 3-STEP ORIENTATION PAUSE BANNER
+         ========================================================================= -->
+    <section aria-label="Before You Read Orientation" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="rounded-3xl bg-gradient-to-br from-forestDeep via-forestMid to-forestDeep dark:from-forestSurface dark:via-forestMid dark:to-forestSurface text-cream p-6 sm:p-8 shadow-museum border border-goldWarm/30">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-goldWarm">Mindful Reading Posture</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-0.5">
+              Before You Read · இந்தத் தொகுப்பைப் படிக்கும் முறை
+            </h2>
+          </div>
+          <span class="text-xs text-cream/75">Not a feed to scroll — a space to reflect.</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+          <!-- Step 1 -->
+          <div class="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 p-5 space-y-1.5">
+            <span class="text-xs font-bold text-goldWarm uppercase tracking-widest">Step 01</span>
+            <h3 class="font-serif text-lg font-semibold">Read slowly</h3>
+            <p class="font-tamil text-sm text-[#A8DFC1]">நிதானமாகப் படியுங்கள்</p>
+            <p class="text-xs text-cream/80 leading-relaxed pt-1">
+              Take one thought line at a time—let the message settle instead of rushing through all 280 cards.
+            </p>
+          </div>
+          <!-- Step 2 -->
+          <div class="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 p-5 space-y-1.5">
+            <span class="text-xs font-bold text-goldWarm uppercase tracking-widest">Step 02</span>
+            <h3 class="font-serif text-lg font-semibold">Pause five seconds</h3>
+            <p class="font-tamil text-sm text-[#A8DFC1]">ஐந்து விநாடி சிந்தியுங்கள்</p>
+            <p class="text-xs text-cream/80 leading-relaxed pt-1">
+              Ask quietly where you witness this climate reality in your own street, classroom, garden, or kitchen.
+            </p>
+          </div>
+          <!-- Step 3 -->
+          <div class="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 p-5 space-y-1.5">
+            <span class="text-xs font-bold text-goldWarm uppercase tracking-widest">Step 03</span>
+            <h3 class="font-serif text-lg font-semibold">Carry one action into today</h3>
+            <p class="font-tamil text-sm text-[#A8DFC1]">இன்று ஒரு செயலைத் தொடங்குங்கள்</p>
+            <p class="text-xs text-cream/80 leading-relaxed pt-1">
+              Tap “Commit Today” on one 1-line CTA—because one repeated daily habit outweighs a hundred one-day pledges.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         8. INTERACTIVE ARCHIVE EXPLORER (MODULAR DATA-DRIVEN SECTION)
+         ========================================================================= -->
+    <section id="archive" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 scroll-mt-40">
+      <!-- Archive Section Header -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-7">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-goldWarm">Modular Archive Explorer · datas.js Architecture</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forestDeep dark:text-cream mt-1">
+            Climate Literacy Thought Cards
+          </h2>
+          <p class="font-tamil text-sm sm:text-base text-emeraldLeaf dark:text-[#8CD1AC] mt-1">
+            14 அத்தியாயங்கள் × 20 இருமொழி சிந்தனை அட்டைகள் = 280 வரிகள்
+          </p>
+        </div>
+
+        <button type="button" onclick="openAssemblyModal()" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-goldSoft dark:bg-goldWarm/15 border border-goldWarm/60 text-forestDeep dark:text-goldWarm text-xs font-bold hover:bg-goldWarm hover:text-cream transition-colors self-start lg:self-auto">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 3 21 3 21 8"></polyline>
+            <line x1="4" y1="20" x2="21" y2="3"></line>
+            <polyline points="21 16 21 21 16 21"></polyline>
+            <line x1="15" y1="15" x2="21" y2="21"></line>
+            <line x1="4" y1="4" x2="9" y2="9"></line>
+          </svg>
+          <span>Random Assembly Card</span>
+        </button>
+      </div>
+
+      <!-- Chapter Navigation Pills (All 14 Chapters dynamically rendered) -->
+      <div class="mb-6">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-slateInk dark:text-[#9EB3A7]">
+            Browse 14 Chapters (4 Narrative Parts)
+          </span>
+          <span id="activeChapterIndicator" class="text-xs font-semibold text-emeraldLeaf dark:text-[#8CD1AC]">
+            Showing CH01 · Climate Change
+          </span>
+        </div>
+        <div class="relative flex items-center gap-2 sm:gap-2.5">
+          <!-- Left Scroll Arrow -->
+          <button
+            type="button"
+            id="chapterScrollLeft"
+            onclick="scrollChapterRail(-1)"
+            aria-label="Scroll chapters backward"
+            title="Previous chapters"
+            class="chapter-arrow-btn shrink-0 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder hover:border-goldWarm hover:bg-goldSoft/60 dark:hover:bg-forestMid text-forestDeep dark:text-cream flex items-center justify-center shadow-sm transition-all"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <!-- Scrollable Chapter Pills Rail -->
+          <div id="chapterPillsContainer" class="flex-1 flex items-center gap-2 overflow-x-auto scroll-smooth py-1 no-scrollbar">
+            <!-- Populated by JavaScript from CHAPTERS array -->
+          </div>
+
+          <!-- Right Scroll Arrow -->
+          <button
+            type="button"
+            id="chapterScrollRight"
+            onclick="scrollChapterRail(1)"
+            aria-label="Scroll chapters forward"
+            title="More chapters"
+            class="chapter-arrow-btn shrink-0 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder hover:border-goldWarm hover:bg-goldSoft/60 dark:hover:bg-forestMid text-forestDeep dark:text-cream flex items-center justify-center shadow-sm transition-all"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Search, SDG Filter & Reset Controls -->
+      <div class="rounded-2xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder p-4 mb-8 shadow-sm">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
+          <!-- Bilingual Search Input -->
+          <div class="md:col-span-6 relative">
+            <svg class="w-4 h-4 text-slateInk/70 dark:text-[#9EB3A7] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="text"
+              id="searchInput"
+              oninput="handleFilterChange()"
+              placeholder="Search in English or தமிழ் (e.g., rain, மழை, trees, பருவமழை)..."
+              class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-parchment dark:bg-forestNight border border-museumBorder dark:border-forestBorder text-sm font-tamil text-charcoal dark:text-cream placeholder:text-slateInk/60 dark:placeholder:text-[#849D8F] focus:outline-none focus:ring-2 focus:ring-emeraldLeaf/40"
+            />
+          </div>
+
+          <!-- SDG Filter Dropdown -->
+          <div class="md:col-span-3">
+            <select
+              id="sdgFilter"
+              onchange="handleFilterChange()"
+              aria-label="Filter cards by UN SDG"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-parchment dark:bg-forestNight border border-museumBorder dark:border-forestBorder text-sm font-medium text-charcoal dark:text-cream focus:outline-none focus:ring-2 focus:ring-emeraldLeaf/40"
+            >
+              <option value="ALL">All UN SDGs</option>
+              <option value="SDG 4">SDG 4 · Quality Education</option>
+              <option value="SDG 11">SDG 11 · Sustainable Cities</option>
+              <option value="SDG 12">SDG 12 · Responsible Consumption</option>
+              <option value="SDG 13">SDG 13 · Climate Action</option>
+              <option value="SDG 14">SDG 14 · Life Below Water</option>
+              <option value="SDG 15">SDG 15 · Life on Land</option>
+              <option value="SDG 3*">SDG 3* · Good Health (Supporting)</option>
+              <option value="SDG 6*">SDG 6* · Clean Water (Supporting)</option>
+            </select>
+          </div>
+
+          <!-- Results Count + Reset -->
+          <div class="md:col-span-3 flex items-center justify-between md:justify-end gap-3">
+            <span id="resultsCountLabel" class="text-xs font-semibold text-slateInk dark:text-[#A9BEB2] tabular-nums">
+              20 cards shown
+            </span>
+            <button type="button" onclick="resetFilters()" class="px-3.5 py-2 rounded-xl bg-sand dark:bg-forestMid hover:bg-museumBorder dark:hover:bg-forestBorder text-xs font-semibold text-forestDeep dark:text-cream transition-colors">
+              Reset Filters
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cards Container (Responsive 2-Col Desktop / 1-Col Mobile) -->
+      <div id="cardsGrid" class="grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-6">
+        <!-- Populated dynamically by renderCards() -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       CALM ARCHIVAL FOOTER (Shared Across All 3 Rooms)
+       ========================================================================= -->
+  <footer class="border-t border-museumBorder dark:border-forestBorder bg-cream/85 dark:bg-forestSurface/70 mt-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 space-y-8">
+
+      <!-- Inspiring Bilingual Closing Quote -->
+      <div class="rounded-3xl bg-parchment/90 dark:bg-forestNight/70 border border-goldWarm/45 px-6 py-6 sm:px-8 sm:py-7 text-center max-w-4xl mx-auto shadow-sm space-y-2.5">
+        <span class="inline-block text-[10px] font-bold uppercase tracking-[0.24em] text-goldWarm">
+          Closing Reflection · நிறைவுச் சிந்தனை
+        </span>
+        <blockquote class="lang-en font-serif italic text-lg sm:text-xl text-forestDeep dark:text-cream leading-relaxed">
+          “We do not inherit Earth’s balance by chance; we sustain it by what we think today and practice every day.”
+        </blockquote>
+        <p class="lang-ta font-tamil text-sm sm:text-base font-semibold text-emeraldLeaf dark:text-[#95D5B2] leading-relaxed">
+          «பூமியின் சமநிலை தற்செயலாய் நிலைக்காது; இன்றைய நம் பசுமைச் சிந்தனையும் தினசரி செயலுமே நாளைய தலைமுறையைக் காக்கும்.»
+        </p>
+      </div>
+
+      <!-- Room Links + Archival Information -->
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="space-y-1.5 max-w-2xl">
+          <p class="font-serif text-lg font-bold text-forestDeep dark:text-cream">
+            Think Green, Then Skill Green · <span class="font-tamil font-semibold text-emeraldLeaf dark:text-[#8CD1AC]">பசுமையாய் சிந்திப்போம், பிறகு செயல்படுவோம்</span>
+          </p>
+          <p class="text-xs sm:text-sm text-slateInk dark:text-[#A9BEB2] leading-relaxed">
+            An independent, non-commercial Open Educational Resource (OER) aligned with UNESCO ESD for 2030 &amp; UN SDGs 4, 11, 12, 13, 14, 15. Built as an ad-free, low-bandwidth archive for schools, homes, and rural connections.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-1 text-xs font-semibold text-emeraldLeaf dark:text-[#8CD1AC]">
+            <a href="numbers.html" class="hover:underline">Room 1: Planet in One Number (42)</a>
+            <span class="opacity-40">·</span>
+            <a href="proverbs.html" class="hover:underline">Room 2: 100 Eco-Proverbs</a>
+            <span class="opacity-40">·</span>
+            <a href="index.html#archive" class="hover:underline">Room 3: 280 Thought Cards</a>
+          </div>
+        </div>
+
+        <a href="#top" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-parchment dark:bg-forestNight border border-museumBorder dark:border-forestBorder text-xs font-semibold text-forestDeep dark:text-cream hover:border-goldWarm transition-colors shrink-0">
+          <span>Back to Top</span>
+          <span>↑</span>
+        </a>
+      </div>
+
+      <!-- Public-Good Community Impact Counter Bar (Zero Cookies · Zero Google Analytics) -->
+      <div class="no-print rounded-2xl bg-parchment/90 dark:bg-forestNight/75 border border-museumBorder dark:border-forestBorder px-5 py-4 flex flex-col lg:flex-row items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 sm:gap-6">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-xl bg-sageMist dark:bg-forestMid text-emeraldLeaf dark:text-[#8CD1AC] flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </span>
+            <div>
+              <span id="impactCopiesCount" class="block text-lg sm:text-xl font-bold font-serif text-forestDeep dark:text-cream tabular-nums leading-none">0</span>
+              <span class="text-[10px] font-bold uppercase tracking-wider text-slateInk dark:text-[#9EB3A7]">Times Copied &amp; Shared</span>
+            </div>
+          </div>
+
+          <span class="hidden sm:block w-px h-8 bg-museumBorder dark:bg-forestBorder" aria-hidden="true"></span>
+
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-xl bg-goldSoft dark:bg-goldWarm/15 text-goldWarm flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </span>
+            <div>
+              <span id="impactDownloadsCount" class="block text-lg sm:text-xl font-bold font-serif text-forestDeep dark:text-cream tabular-nums leading-none">0</span>
+              <span class="text-[10px] font-bold uppercase tracking-wider text-slateInk dark:text-[#9EB3A7]">Downloads &amp; Prints</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center gap-2.5">
+          <div class="flex flex-wrap items-center justify-center gap-2">
+            <button type="button" onclick="downloadCurrentRoomSheet()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forestDeep hover:bg-emeraldLeaf dark:bg-emeraldLeaf dark:hover:bg-sageBright text-cream text-xs font-semibold transition-colors whitespace-nowrap">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              <span>Download Chapter (.txt)</span>
+            </button>
+            <button type="button" onclick="printCurrentRoom()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-cream dark:bg-forestSurface border border-museumBorder dark:border-forestBorder hover:border-goldWarm text-forestDeep dark:text-cream text-xs font-semibold transition-colors whitespace-nowrap">
+              <svg class="w-3.5 h-3.5 text-goldWarm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+              <span>Print / Save PDF</span>
+            </button>
+          </div>
+          <span id="impactSyncNote" class="text-[10px] text-slateInk/80 dark:text-[#8DA598] text-center sm:text-right">
+            Live Community Count · Zero Cookies · Zero Ad-Tracking
+          </span>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright & Legacy Line -->
+      <div class="pt-6 border-t border-museumBorder/80 dark:border-forestBorder text-center">
+        <p class="text-[11px] sm:text-xs font-semibold tracking-[0.18em] uppercase text-forestDeep/85 dark:text-[#C5D5CC]">
+          &copy; 2026 | FOR PLANET . FOR FUTURE . FOR LEGACY . FOR CONTINUITY |
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       SPOTLIGHT MODAL: TODAY'S SCHOOL ASSEMBLY PICK
+       ========================================================================= -->
+  <div id="assemblyModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-forestDeep/65 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="relative w-full max-w-2xl rounded-3xl bg-cream dark:bg-forestSurface border border-goldWarm/60 shadow-2xl p-6 sm:p-8 max-h-[90vh] overflow-y-auto animate-fade-up">
+      <!-- Close Button -->
+      <button type="button" onclick="closeAssemblyModal()" aria-label="Close modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-sand dark:bg-forestNight text-forestDeep dark:text-cream flex items-center justify-center hover:bg-goldSoft transition-colors font-bold">
+        ✕
+      </button>
+
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-goldSoft dark:bg-goldWarm/15 text-goldWarm text-[11px] font-bold uppercase tracking-wider mb-4">
+        ★ Today's School Assembly Pick · இன்றைய பள்ளி காலைச் சிந்தனை
+      </div>
+
+      <div id="modalCardBody" class="space-y-4">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-museumBorder dark:border-forestBorder flex flex-wrap items-center justify-between gap-3">
+        <button type="button" onclick="pickRandomCardForModal()" class="px-4 py-2.5 rounded-xl bg-sand dark:bg-forestNight hover:bg-museumBorder dark:hover:bg-forestMid text-xs font-bold text-forestDeep dark:text-cream transition-colors">
+          ↻ Pick Another Card
+        </button>
+        <div class="flex items-center gap-2.5">
+          <button type="button" id="modalCopyBtn" onclick="copyCurrentModalCard()" class="px-4 py-2.5 rounded-xl border border-museumBorder dark:border-forestBorder text-xs font-semibold text-forestDeep dark:text-cream hover:border-emeraldLeaf transition-colors">
+            Copy for Assembly
+          </button>
+          <button type="button" id="modalPledgeBtn" onclick="toggleCurrentModalPledge()" class="px-4 py-2.5 rounded-xl bg-forestDeep dark:bg-emeraldLeaf text-cream text-xs font-semibold hover:bg-emeraldLeaf transition-colors">
+            Commit Today / இன்று செய்வேன்
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Floating Toast Feedback (No alert() used anywhere) -->
+  <div id="toastBanner" class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div class="px-4 py-3 rounded-2xl bg-forestDeep dark:bg-emeraldLeaf text-cream text-xs sm:text-sm font-semibold shadow-xl border border-goldWarm/40 flex items-center gap-2">
+      <span class="text-goldWarm">✓</span>
+      <span id="toastMessage">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       EXTERNAL MODULAR SCRIPTS (Load datas.js first, then script.js)
+       ========================================================================= -->
+  <script src="js/datas.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/impact-counter.js"></script>
+</body>
+</html>
